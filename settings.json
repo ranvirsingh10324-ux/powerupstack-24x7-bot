@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "rivalsmp19.playserver.pro",
-    "port": 35829,
+    "port": 10239,
     "version": "1.21.11",
     "try-creative": false
   },
